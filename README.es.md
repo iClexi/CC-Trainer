@@ -2,7 +2,7 @@
 
 # ISC2 CC Trainer Pro
 
-Simulador de práctica con un banco original de 1.000 preguntas, examen adaptativo, historial local, puntuación por dominio, estudio y revisión con explicaciones.
+Simulador independiente para preparar la certificación ISC2 CC. Genera 1.000 preguntas de práctica a partir de plantillas propias. Permite estudiar por dominio, simular un examen adaptativo y revisar las explicaciones y el historial local.
 
 ## Cómo usarlo
 
@@ -27,6 +27,7 @@ Descarga `index.html` y ábrelo en un navegador. El archivo contiene la aplicaci
 
 ## Notas
 
-- Las preguntas originales se basan en los temas públicos del examen ISC2 CC.
+- Las preguntas se basan en los temas públicos de ISC2 CC. El material es de práctica y no contiene preguntas oficiales.
 - El navegador guarda los intentos en local.
 - En el examen, la corrección y las explicaciones aparecen al final.
+- Los [avisos de terceros](THIRD_PARTY_NOTICES.txt) también están en el código fuente de `index.html`, dentro de `third-party-notices`.

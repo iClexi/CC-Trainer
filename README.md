@@ -5,9 +5,9 @@
 ![Status](https://img.shields.io/badge/status-ready-007c78?style=for-the-badge)
 ![HTML](https://img.shields.io/badge/HTML-single_file-e34f26?style=for-the-badge&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-embedded-f7df1e?style=for-the-badge&logo=javascript&logoColor=111)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-enabled-222?style=for-the-badge&logo=github&logoColor=white)
+[Open the trainer on GitHub Pages](https://iclexi.github.io/CC-Trainer/)
 
-Standalone ISC2 Certified in Cybersecurity practice trainer with an original 1000-question bank, adaptive exam flow, local score history, domain scoring, study mode, weak-domain drills, and final review with justifications.
+An independent study tool for ISC2 Certified in Cybersecurity. It generates 1,000 practice questions from original templates. Study by domain, take an adaptive practice exam and review explanations and local score history.
 
 ## How To Use
 
@@ -32,6 +32,7 @@ Download `index.html` and open it directly in a browser. Everything is embedded 
 
 ## Notes
 
-- The question bank is original study content aligned to public ISC2 CC exam-domain topics.
+- The questions follow public ISC2 CC exam topics. They are practice material and do not include official exam questions.
 - The app stores attempts locally in the browser.
 - Exam Mode intentionally hides correctness and explanations until the final review.
+- The [third-party notices](THIRD_PARTY_NOTICES.txt) are also in the `index.html` source under `third-party-notices`.
